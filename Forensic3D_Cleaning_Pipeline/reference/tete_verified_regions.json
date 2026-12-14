@@ -1,0 +1,822 @@
+{
+  "schema": "forensic3d.review.v1",
+  "input_sha256": "f0d3c8f2368eaa158f096ba0aaf5cc68e01a68e26bcaf50dcf304ae79f7886f8",
+  "note": "Only expert labels can authorize future corrections. Edit labels, not geometry.",
+  "allowed_labels": [
+    "NATURAL_ANATOMY",
+    "CONFIRMED_UNWANTED",
+    "CONFIRMED_DEFECT",
+    "ACCEPTED_UNCERTAIN",
+    "UNCERTAIN"
+  ],
+  "items": [
+    {
+      "id": "C001",
+      "type": "component",
+      "label": "UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Main skull surface \u2014 not verified defect-free"
+    },
+    {
+      "id": "C002",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C003",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C004",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C005",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C006",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C007",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C008",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C009",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C010",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C011",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C012",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C013",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C014",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C015",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C016",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C017",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C018",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C019",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C020",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C021",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C022",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C023",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C024",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C025",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C026",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C027",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C028",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C029",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C030",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C031",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C032",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C033",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C034",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C035",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C036",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "C037",
+      "type": "component",
+      "label": "CONFIRMED_UNWANTED",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Cyan detached geometry confirmed not part of skull"
+    },
+    {
+      "id": "L001",
+      "type": "boundary_loop",
+      "label": "NATURAL_ANATOMY",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Largest two natural boundaries"
+    },
+    {
+      "id": "L002",
+      "type": "boundary_loop",
+      "label": "NATURAL_ANATOMY",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Largest two natural boundaries"
+    },
+    {
+      "id": "L003",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L004",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L005",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L006",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L007",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L008",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L009",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L010",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L011",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L012",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L013",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L014",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L015",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L016",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L017",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L018",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L019",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L020",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L021",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L022",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L023",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L024",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L025",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L026",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L027",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L028",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L029",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L030",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L031",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L032",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L033",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L034",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L035",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L036",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L037",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L038",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L039",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L040",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L041",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L042",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L043",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L044",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L045",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L046",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L047",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L048",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L049",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L050",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L051",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L052",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L053",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L054",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L055",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L056",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L057",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L058",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L059",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L060",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L061",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L062",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L063",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    },
+    {
+      "id": "L064",
+      "type": "boundary_loop",
+      "label": "ACCEPTED_UNCERTAIN",
+      "by": "expert_visual_review",
+      "source": "user confirmation Dec 2026",
+      "comment": "Preserve; whether acquisition or topology unresolved"
+    }
+  ]
+}
